@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Educare Global School | New Highway, Geddada</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f9ff;
+color:#333;
+line-height:1.7;
+}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:white;
+padding:16px 8%;
+box-shadow:0 3px 18px rgba(0,0,0,.1);
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+gap:35px;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav a{
+text-decoration:none;
+color:#003566;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0a74da;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+
+background:
+linear-gradient(rgba(0,25,70,.75),rgba(0,25,70,.75)),
+url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:21px;
+max-width:900px;
+margin:auto;
+line-height:1.9;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+border-radius:50px;
+background:#ff9f1c;
+text-decoration:none;
+color:white;
+font-weight:700;
+transition:.4s;
+}
+
+.btn:hover{
+background:#ff7300;
+transform:translateY(-5px);
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.title h2{
+font-size:42px;
+color:#003566;
+}
+
+.title p{
+color:gray;
+margin-top:8px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.about-text{
+font-size:17px;
+}
+
+.chairman{
+background:white;
+}
+
+.chairman-box{
+display:grid;
+grid-template-columns:350px 1fr;
+gap:50px;
+align-items:center;
+padding:40px;
+border-radius:25px;
+background:linear-gradient(135deg,#fff,#eef5ff);
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.chairman-box img{
+width:100%;
+height:460px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.chairman-text h3{
+font-size:38px;
+color:#003566;
+}
+
+.chairman-text h4{
+color:#0a74da;
+margin-bottom:20px;
+}
+
+.quote{
+background:#004aad;
+padding:20px;
+color:white;
+border-left:8px solid orange;
+margin-top:25px;
+border-radius:12px;
+font-style:italic;
+}
+
+.facilities{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.card h3{
+color:#004aad;
+margin-bottom:10px;
+}
+
+.stats{
+background:linear-gradient(45deg,#003566,#008cff);
+color:white;
+}
+
+.stats-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+text-align:center;
+gap:30px;
+}
+
+.stat h1{
+font-size:55px;
+}
+
+.location{
+background:#eaf2ff;
+text-align:center;
+}
+
+iframe{
+width:100%;
+height:450px;
+border:none;
+margin-top:30px;
+border-radius:20px;
+}
+
+footer{
+background:#001b3a;
+padding:45px;
+color:white;
+text-align:center;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:42px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.chairman-box{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#chairman">Chairman</a></li>
+<li><a href="#facilities">Facilities</a></li>
+<li><a href="#location">Location</a></li>
+</ul>
+
+</nav>
+
+
+<header>
+
+<div class="hero">
+
+<h1>Educare Global School</h1>
+
+<p>
+
+Located at <b>New Highway, Geddada</b>, Educare Global School is a
+modern institution committed to academic excellence, creativity,
+values and holistic development.
+
+We provide an inspiring environment where children grow into
+confident leaders and lifelong learners.
+
+</p>
+
+<a href="#about" class="btn">Explore Campus</a>
+
+</div>
+
+</header>
+
+
+<section id="about">
+
+<div class="title">
+<h2>About Educare Global School</h2>
+<p>Inspiring Young Minds For The Future</p>
+</div>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80">
+
+<div class="about-text">
+
+<p>
+
+Welcome to <b>Educare Global School</b>, a vibrant educational
+institution located at New Highway, Geddada.
+
+Our school creates an atmosphere where learning becomes joyful,
+meaningful and transformational.
+
+We follow NEP-aligned educational practices that encourage
+creativity, experiential learning, skill development and
+student-centered education.
+
+</p>
+
+<br>
+
+<p>
+
+Our classrooms for young minds are designed to promote
+interaction, imagination and exploration. Students learn
+through innovative teaching methods, activities and hands-on
+experiences.
+
+We believe every child is unique and deserves opportunities
+to discover their strengths and talents.
+
+</p>
+
+<br>
+
+<p>
+
+Our highly experienced faculty from different states across
+India brings diversity, expertise and rich educational
+experiences into classrooms.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="chairman" id="chairman">
+
+<div class="title">
+<h2>Message From Our Chairman</h2>
+<p>Vision • Leadership • Inspiration</p>
+</div>
+
+<div class="chairman-box">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzdn4hlc5ha1c1bxfZWdeqv8JawifQL1GUiCgk2blnnw&s">
+
+<div class="chairman-text">
+
+<h3>Sri Mr. Murarji Sir</h3>
+
+<h4>Chairman – Educare Global School</h4>
+
+<p>
+
+Educare Global School proudly moves forward under the guidance
+and visionary leadership of <b>Sri Mr. Murarji Sir</b>.
+
+A passionate educationist, mentor and motivator, he believes
+education should shape not only intelligence but also values,
+character and purpose.
+
+</p>
+
+<br>
+
+<p>
+
+Sri Mr. Murarji Sir is also the author of the inspirational book
+<b>"The Real Parenting Within"</b>.
+
+The book reflects thoughtful perspectives on parenting and
+emphasizes understanding children emotionally and psychologically.
+
+It highlights how education and parenting together create
+strong, compassionate and responsible individuals.
+
+</p>
+
+<br>
+
+<p>
+
+His educational philosophy focuses on helping students become
+future-ready citizens through academics, leadership,
+sports, arts, discipline and life skills.
+
+Under his guidance, Educare Global School continues building
+an environment where students learn with curiosity and grow
+with confidence.
+
+</p>
+
+<div class="quote">
+
+"Education is not simply teaching lessons; it is awakening the
+strength and greatness hidden within every child."
+
+— Sri Mr. Murarji Sir
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="facilities">
+
+<div class="title">
+<h2>World Class Facilities</h2>
+<p>Designed for Learning, Growth and Joy</p>
+</div>
+
+<div class="facilities">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=80">
+<h3>Big Library</h3>
+<p>Large collection of books, journals, story books and digital learning resources.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1000&q=80">
+<h3>Playground & Running Track</h3>
+<p>Spacious sports area with athletic track and outdoor activities.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600965962361-9035dbfd1c50?auto=format&fit=crop&w=1000&q=80">
+<h3>Swimming Pool</h3>
+<p>Swimming training and fitness development programs.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80">
+<h3>Computer Labs</h3>
+<p>Modern technology-enabled learning systems.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=80">
+<h3>Science Laboratories</h3>
+<p>Hands-on learning and practical experimentation.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=80">
+<h3>Music & Dance</h3>
+<p>Programs nurturing creativity and artistic expression.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=80">
+<h3>Yoga Shala</h3>
+<p>Mindfulness and wellness sessions for balanced development.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1000&q=80">
+<h3>Balavatika</h3>
+<p>Special colorful learning space for pre-primary children.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80">
+<h3>Indoor Games & Cafeteria</h3>
+<p>Safe recreational space and healthy food environment.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="stats">
+
+<div class="title">
+<h2 style="color:white">School Highlights</h2>
+</div>
+
+<div class="stats-box">
+
+<div class="stat">
+<h1>25+</h1>
+<p>Expert Faculty</p>
+</div>
+
+<div class="stat">
+<h1>500+</h1>
+<p>Students</p>
+</div>
+
+<div class="stat">
+<h1>15+</h1>
+<p>Activities</p>
+</div>
+
+<div class="stat">
+<h1>10+</h1>
+<p>Learning Facilities</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="location" class="location">
+
+<div class="title">
+
+<h2>School Location</h2>
+<p>Educare Global School • New Highway • Geddada</p>
+
+</div>
+
+<p>
+
+Located in a peaceful and student-friendly environment,
+Educare Global School provides a safe atmosphere that inspires
+learning and growth.
+
+</p>
+
+<iframe
+src="https://maps.google.com/maps?q=Geddada&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+
+<footer>
+
+<h2>Educare Global School</h2>
+
+<br>
+
+<p>
+
+New Highway, Geddada
+
+<br><br>
+
+Shaping Young Minds For A Better Tomorrow
+
+</p>
+
+</footer>
+
+</body>
+</html>
