@@ -1,0 +1,2 @@
+# Educare_Global_School
+EDUCARE GLOBAL SCHOOL - A FUTURE READY SCHOOL
